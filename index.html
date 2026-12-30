@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>চর্চা - অনলাইন লার্নিং ও প্রিপারেশন</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>চর্চা</h2>
+            <nav>
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-home"></i> হোম</a></li>
+                    <li><a href="#"><i class="fas fa-file-alt"></i> মক টেস্ট</a></li>
+                    <li><a href="#"><i class="fas fa-question-circle"></i> কুইক এমসিকিউ</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> কোয়েশ্চেন ব্যাংক</a></li>
+                    <li><a href="#"><i class="fas fa-trophy"></i> লিডারবোর্ড</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="user-info">
+                    <span>স্ট্রিক: <strong>৫ দিন</strong></span>
+                    <span>XP: <strong>১২০০</strong></span>
+                </div>
+            </header>
+
+            <section class="dashboard">
+                <div class="card streak-card">
+                    <h3>আজকের লক্ষ্য</h3>
+                    <p>একটি মক টেস্ট সম্পন্ন করুন</p>
+                </div>
+                <div class="card stats-card">
+                    <h3>সাম্প্রতিক পারফরম্যান্স</h3>
+                    <div id="stats-data">গড় স্কোর: ৮৫%</div>
+                </div>
+            </section>
+
+            <section class="mock-test-section">
+                <h2>মক টেস্ট শুরু করুন</h2>
+                <button id="start-test-btn" class="btn-primary">মক টেস্ট দিন</button>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
